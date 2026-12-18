@@ -1,0 +1,16 @@
+/* Shahar tadbirlari: afishalar devori: beton-kulrang fon, burchagi qiyshaygan rangli afishalar, og‘ir Dela Gothic One sarlavhalari va Wix Madefor Text matni. */
+:root{--bg:#d9d7d2;--surface:#fff;--ink:#171515;--muted:#4c4a46;--line:#bdbab3;--radius:0;--btn-radius:0;--display:"Dela Gothic One",Impact,sans-serif;--body:"Wix Madefor Text",system-ui,sans-serif}
+h1,h2{font-weight:400}h1{font-size:clamp(2.8rem,7vw,6rem);line-height:1}
+.hero{padding-block:clamp(36px,6vw,72px) 24px;display:grid;gap:14px}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px;padding-bottom:var(--gap);background:repeating-linear-gradient(90deg,transparent 0 120px,#00000008 120px 121px)}
+.poster{background:#fff;position:relative;padding:22px 20px 18px;display:grid;gap:8px;align-content:start;min-height:330px;box-shadow:0 14px 24px -14px #0008;transition:transform .2s}
+.poster::before{content:"";position:absolute;top:-8px;left:50%;width:70px;height:18px;background:#ffffffb3;transform:translateX(-50%) rotate(-3deg)}
+.pa{transform:rotate(-1.6deg)}.pb{transform:rotate(1.3deg)}.poster:hover,.poster:focus-within{transform:rotate(0) scale(1.02)}
+.c1,.c6{background:var(--accent);color:#fff}.c2,.c7{background:#ffd23f}.c3,.c8{background:#2f4bff;color:#fff}.c4,.c9{background:#fff}.c5,.c10{background:#171515;color:#fff}
+.poster h2{font-size:clamp(1.6rem,2.6vw,2.1rem);line-height:1.05}
+.when{font-weight:700}.what{opacity:.85}.cost{font:400 1.2rem var(--display);margin-top:auto}
+.poster a{justify-self:start;color:inherit;font-weight:700;border:2px solid currentColor;padding:8px 14px;text-decoration:none}.poster a:hover{text-decoration:underline;text-underline-offset:4px}
+.visit{background:var(--ink);color:#fff}.visit dt{color:#bbb}.visit a:not(.btn){color:#fff}.foot{background:#0b0a0a}
+.form{background:#fff;padding:clamp(20px,3vw,34px)}
+.items{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}.item{background:#fff;padding:20px;display:grid;gap:6px}.item-name{font:400 1.4rem var(--display)}.item-link{color:var(--ink);font-weight:700}
+@media(prefers-reduced-motion:reduce){.poster{transition:none}}
